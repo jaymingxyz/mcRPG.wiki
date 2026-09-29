@@ -1,0 +1,1 @@
+mcRPG is a fork of [mcMMO](https://github.com/mcMMO-Dev/mcMMO) by nossr50 and the mcMMO contributors, released under the GNU GPL v3. Found a mistake on this wiki or a bug in the plugin? [Open an issue](https://github.com/jaymingxyz/mcRPG/issues).
