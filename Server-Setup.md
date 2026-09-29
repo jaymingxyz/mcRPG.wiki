@@ -4,7 +4,7 @@ This page is for server owners: installing mcRPG, what the config files do, and 
 
 ## Requirements
 
-- **Spigot or Paper** for Minecraft **1.20.5 or newer**. Maces need 1.21 or newer, Spears 1.21.11, and copper armor (for Copper Mastery) 1.21.9.
+- **Paper** Minecraft **26.3**. Any older versions are untested... but may work.
 - **Java:** whatever your Minecraft version needs. mcRPG itself needs Java 17 or newer.
 - Optional: PlaceholderAPI, WorldGuard.
 
@@ -12,7 +12,7 @@ This page is for server owners: installing mcRPG, what the config files do, and 
 
 ## Installing
 
-1. Download `mcRPG.jar` from the [releases page](https://github.com/jaymingxyz/mcRPG/releases), or build it yourself (see the [README](https://github.com/jaymingxyz/mcRPG#building)).
+1. Download the latest release from the [releases page](https://github.com/jaymingxyz/mcRPG/releases), or build it yourself (see the [README](https://github.com/jaymingxyz/mcRPG#building)).
 2. Put it in your server's `plugins` folder.
 3. Restart the server. mcRPG creates `plugins/mcRPG/` with its config files.
 
